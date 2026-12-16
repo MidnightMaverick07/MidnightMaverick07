@@ -17,15 +17,13 @@ I'm an undergraduate at IIT Kharagpur. I build full-stack AI applications and am
 | [Multi-Agent SLAM](https://github.com/MidnightMaverick07/AGV-Task-3) | A C++ simulation where two agents use LiDAR to explore and contribute to a shared occupancy map. |
 | [GenZ Compiler](https://github.com/MidnightMaverick07/GenZ-Compiler) | A small language with slang-based syntax, built to explore tokenization, parsing, and interpretation. |
 
-## 🛠️ Languages & Tools
+## 🛠️ Tech Stack
 
-| Area | Technologies |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, C++, SQL |
-| Frontend | React, Next.js, HTML, CSS |
-| Backend and data | FastAPI, SQLite, PostgreSQL |
-| AI and robotics | PyTorch, OpenCV, Raylib, Meta-World, Gemini, Cognee |
-| Version control and automation | Git, GitHub, GitHub Actions |
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,py,cpp,fastapi,postgres,sqlite,pytorch,sklearn,opencv,docker,git,github,githubactions,vercel&amp;perline=10" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Tailwind CSS, Python, C++, FastAPI, PostgreSQL, SQLite, PyTorch, scikit-learn, OpenCV, Docker, Git, GitHub, GitHub Actions, and Vercel" />
+</p>
+
+<p align="center"><sub>Also working with SQL, Raylib, Meta-World, Gemini, and Cognee.</sub></p>
 
 ## 📊 GitHub Stats
 
@@ -45,13 +43,11 @@ I'm an undergraduate at IIT Kharagpur. I build full-stack AI applications and am
 ## 🔗 Connect with Me
 
 <p align="center">
-  <a href="https://subhojeetghosh.dev/">Portfolio</a>
-  ·
-  <a href="https://www.linkedin.com/in/subhojeetghosh100/">LinkedIn</a>
-  ·
-  <a href="https://x.com/subhojeet_mvrk">Twitter / X</a>
-  ·
-  <a href="mailto:subhojeetghosh100@gmail.com">Email</a>
+  <a href="https://subhojeetghosh.dev/" title="Portfolio"><img src="https://api.iconify.design/lucide/globe.svg?color=%2358a6ff" alt="Portfolio" width="40" height="40" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/subhojeetghosh100/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40" /></a>
+  &nbsp;
+  <a href="https://x.com/subhojeet_mvrk" title="Twitter / X"><img src="https://skillicons.dev/icons?i=twitter" alt="Twitter / X" width="40" height="40" /></a>
+  &nbsp;
+  <a href="mailto:subhojeetghosh100@gmail.com" title="Email"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" width="40" height="40" /></a>
 </p>
-
-
