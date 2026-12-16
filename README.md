@@ -1,6 +1,6 @@
 <h1 align="center"><code>~/subhojeet</code></h1>
 
-<p align="center"><b>Subhojeet Ghosh</b><br /><code>IIT Kharagpur · Applied AI · Web development · Robotics simulation</code></p>
+<p align="center"><b>Subhojeet Ghosh</b><br /><code>IIT Kharagpur · Applied AI · LLM Serving · Inference Engineering</code></p>
 
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated pixel-art banner" width="100%" />
 
@@ -74,7 +74,7 @@ Git, GitHub, Docker, Docker Compose, n8n, PostHog, Vercel, Render, Claude Code
 ## `> contact` · Find me online
 
 <p align="center">
-  <a href="https://subhojeetghosh.dev/" title="Portfolio"><img src="./assets/portfolio.png" alt="Portfolio" width="40" height="40" /></a>
+  <a href="https://subhojeetghosh.dev/" title="Portfolio"><img src="./assets/portfolio-inverted.svg" alt="Portfolio" width="40" height="40" /></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/subhojeetghosh100/" title="LinkedIn"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40" height="40" /></a>
   &nbsp;
