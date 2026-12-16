@@ -54,6 +54,4 @@ I'm an undergraduate at IIT Kharagpur. I build full-stack AI applications and am
   <a href="mailto:subhojeetghosh100@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <sub>Adapted from the <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">Creative Dev template</a> by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> on GitSkins.</sub>
-</p>
+
