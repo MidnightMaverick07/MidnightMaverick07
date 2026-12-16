@@ -6,9 +6,7 @@
 
 ## 📌 About Me
 
-I'm an undergraduate at IIT Kharagpur. I build full-stack AI applications and am learning how to make LLM inference and serving more efficient. I also experiment with robotics in simulation, from training a robot to open a door to getting two robots to build a shared map.
-
-I enjoy digging into how things work. That’s what led me to build an interpreter for a language inspired by Gen Z and Indian slang.
+I'm an undergraduate at IIT Kharagpur. I build full-stack AI applications and am learning how to make LLM inference and serving more efficient. I also experiment with robotics in simulation and enjoy digging into how things work. That’s what led me to build an interpreter for a language inspired by Gen Z and Indian slang.
 
 ## 🚀 Selected Projects
 
